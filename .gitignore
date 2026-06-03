@@ -1,0 +1,6 @@
+__pycache__/ 
+*.pyc 
+.env 
+uploads/ 
+exports/ 
+wrong_questions.json 
